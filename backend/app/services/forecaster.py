@@ -61,11 +61,12 @@ def forecast_by_category(db: Session, tenant_id: int, horizon_days: int = 30) ->
             model = Ridge(alpha=10.0)
             model.fit(X, y)
             y_hat_hist = model.predict(X)
-            resid_std = float(np.std(y - y_hat_hist))
+            dof_denom = max(n - 2, 1)
+            resid_std = float(np.sqrt(np.sum((y - y_hat_hist) ** 2) / dof_denom))
             preds = np.maximum(0.0, model.predict(X_fut))
         else:
             mean_val = float(np.mean(y))
-            resid_std = float(np.std(y)) if n > 1 else max(mean_val * 0.25, 1.0)
+            resid_std = float(np.std(y, ddof=1)) if n > 1 else max(mean_val * 0.25, 1.0)
             preds = np.full(horizon, max(0.0, mean_val))
 
         resid_std = max(resid_std, float(np.mean(y)) * 0.1, 1.0)

@@ -43,12 +43,14 @@ def _clean_numeric(series: pd.Series) -> pd.Series:
 
 def parse_and_clean_pos_file(file_bytes: bytes, filename: str) -> CleanedPOSResult:
     lower_name = filename.lower()
-    if lower_name.endswith((".xlsx", ".xls")):
-        raw_df = pd.read_excel(BytesIO(file_bytes))
+    if lower_name.endswith(".xlsx"):
+        raw_df = pd.read_excel(BytesIO(file_bytes), engine="openpyxl")
+    elif lower_name.endswith(".xls"):
+        raw_df = pd.read_excel(BytesIO(file_bytes), engine="xlrd")
     elif lower_name.endswith(".csv"):
         raw_df = pd.read_csv(BytesIO(file_bytes))
     else:
-        raise ValueError("Unsupported file format. Please upload a .csv or .xlsx POS export.")
+        raise ValueError("Unsupported file format. Please upload a .csv, .xlsx, or .xls POS export.")
 
     rows_total = len(raw_df)
     if rows_total == 0:
