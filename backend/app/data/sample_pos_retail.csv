@@ -1,0 +1,36 @@
+order_date,sku,product_name,category,quantity,unit_price,total_amount
+2026-06-02,BEV-101,Cold Brew Bottle 500ml,Beverages,14,4.50,63.00
+2026-06-05,SNK-204,Roasted Almonds 250g,Snacks,9,7.25,65.25
+2026-06-08,BEV-102,Sparkling Citrus Water,Beverages,18,2.75,49.50
+2026-06-11,APP-301,Cotton Crew Tee,Apparel,5,19.00,95.00
+2026-06-15,HOM-401,Ceramic Pour-Over Mug,Home & Kitchen,4,15.50,62.00
+2026-06-19,BEV-101,Cold Brew Bottle 500ml,Beverages,16,4.50,72.00
+2026-06-22,SEA-501,Holiday Spice Candle,Seasonal,2,18.00,36.00
+2026-07-03,SNK-204,Roasted Almonds 250g,Snacks,11,7.25,79.75
+2026-07-07,APP-302,Linen Overshirt,Apparel,3,38.00,114.00
+2026-07-12,BEV-102,Sparkling Citrus Water,Beverages,22,2.75,60.50
+2026-07-16,HOM-402,Bamboo Cutting Board,Home & Kitchen,6,21.00,126.00
+2026-07-21,BEV-101,Cold Brew Bottle 500ml,Beverages,20,4.50,90.00
+2026-07-28,SNK-205,Dark Chocolate Sea Salt Bar,Snacks,15,4.00,60.00
+2026-08-04,APP-301,Cotton Crew Tee,Apparel,7,19.00,133.00
+2026-08-09,BEV-101,Cold Brew Bottle 500ml,Beverages,19,4.50,85.50
+2026-08-14,HOM-401,Ceramic Pour-Over Mug,Home & Kitchen,5,15.50,77.50
+2026-08-19,BEV-102,Sparkling Citrus Water,Beverages,25,2.75,68.75
+2026-08-25,SNK-204,Roasted Almonds 250g,Snacks,12,7.25,87.00
+2026-09-02,BEV-101,Cold Brew Bottle 500ml,Beverages,21,4.50,94.50
+2026-09-06,APP-302,Linen Overshirt,Apparel,4,38.00,152.00
+2026-09-10,SNK-205,Dark Chocolate Sea Salt Bar,Snacks,17,4.00,68.00
+2026-09-15,HOM-402,Bamboo Cutting Board,Home & Kitchen,7,21.00,147.00
+2026-09-20,BEV-102,Sparkling Citrus Water,Beverages,24,2.75,66.00
+2026-09-26,BEV-101,Cold Brew Bottle 500ml,Beverages,23,4.50,103.50
+2026-10-03,APP-301,Cotton Crew Tee,Apparel,8,19.00,152.00
+2026-10-08,SNK-204,Roasted Almonds 250g,Snacks,14,7.25,101.50
+2026-10-12,BEV-101,Cold Brew Bottle 500ml,Beverages,26,4.50,117.00
+2026-10-18,HOM-401,Ceramic Pour-Over Mug,Home & Kitchen,6,15.50,93.00
+2026-10-24,BEV-102,Sparkling Citrus Water,Beverages,27,2.75,74.25
+2026-10-29,SNK-205,Dark Chocolate Sea Salt Bar,Snacks,18,4.00,72.00
+2026-11-04,BEV-101,Cold Brew Bottle 500ml,Beverages,28,4.50,126.00
+2026-11-10,APP-302,Linen Overshirt,Apparel,5,38.00,190.00
+2026-11-16,SNK-204,Roasted Almonds 250g,Snacks,15,7.25,108.75
+2026-11-22,BEV-102,Sparkling Citrus Water,Beverages,30,2.75,82.50
+2026-11-28,HOM-402,Bamboo Cutting Board,Home & Kitchen,8,21.00,168.00
